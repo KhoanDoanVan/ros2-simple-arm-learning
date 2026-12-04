@@ -1,3 +1,5 @@
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/check_urdf.launch.py
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/rviz/urdf.rviz
 /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/urdf/materials.xacro
 /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/urdf/simon_arm.xacro
 /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ament_index/resource_index/package_run_dependencies/ros2_simple_arm
