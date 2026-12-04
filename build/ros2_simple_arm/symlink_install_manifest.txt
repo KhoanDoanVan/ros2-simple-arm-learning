@@ -1,0 +1,17 @@
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/urdf/materials.xacro
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/urdf/simon_arm.xacro
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ament_index/resource_index/package_run_dependencies/ros2_simple_arm
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ament_index/resource_index/parent_prefix_path/ros2_simple_arm
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/environment/ament_prefix_path.sh
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/environment/ament_prefix_path.dsv
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/environment/path.sh
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/environment/path.dsv
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/local_setup.bash
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/local_setup.sh
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/local_setup.zsh
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/local_setup.dsv
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/package.dsv
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ament_index/resource_index/packages/ros2_simple_arm
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/cmake/ros2_simple_armConfig.cmake
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/cmake/ros2_simple_armConfig-version.cmake
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/package.xml

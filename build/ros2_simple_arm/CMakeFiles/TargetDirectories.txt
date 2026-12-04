@@ -1,0 +1,9 @@
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm/CMakeFiles/uninstall.dir
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm/CMakeFiles/ros2_simple_arm_uninstall.dir
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm/CMakeFiles/test.dir
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm/CMakeFiles/edit_cache.dir
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm/CMakeFiles/rebuild_cache.dir
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm/CMakeFiles/list_install_components.dir
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm/CMakeFiles/install.dir
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm/CMakeFiles/install/local.dir
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm/CMakeFiles/install/strip.dir
