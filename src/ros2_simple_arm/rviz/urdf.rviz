@@ -75,10 +75,45 @@ Visualization Manager:
           Show Axes: false
           Show Trail: false
           Value: true
+        forearm_link:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        gripper_base:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        left_finger:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        right_finger:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        shoulder_link:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        upper_arm_link:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
         world:
           Alpha: 1
           Show Axes: false
           Show Trail: false
+        wrist_link:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
       Mass Properties:
         Inertia: false
         Mass: false
@@ -96,9 +131,23 @@ Visualization Manager:
         All Enabled: true
         base_link:
           Value: true
+        forearm_link:
+          Value: true
+        gripper_base:
+          Value: true
+        left_finger:
+          Value: true
+        right_finger:
+          Value: true
+        shoulder_link:
+          Value: true
+        upper_arm_link:
+          Value: true
         world:
           Value: true
-      Marker Scale: 1
+        wrist_link:
+          Value: true
+      Marker Scale: 0.20000000298023224
       Name: TF
       Show Arrows: true
       Show Axes: true
@@ -106,7 +155,15 @@ Visualization Manager:
       Tree:
         world:
           base_link:
-            {}
+            shoulder_link:
+              upper_arm_link:
+                forearm_link:
+                  wrist_link:
+                    gripper_base:
+                      left_finger:
+                        {}
+                      right_finger:
+                        {}
       Update Interval: 0
       Value: true
   Enabled: true
@@ -162,18 +219,18 @@ Visualization Manager:
         Swap Stereo Eyes: false
         Value: false
       Focal Point:
-        X: -0.07542768120765686
-        Y: 0.18177740275859833
-        Z: -0.11889902502298355
+        X: -0.31330010294914246
+        Y: 0.06625527888536453
+        Z: 0.080760158598423
       Focal Shape Fixed Size: true
       Focal Shape Size: 0.05000000074505806
       Invert Z Axis: false
       Name: Current View
       Near Clip Distance: 0.009999999776482582
-      Pitch: 0.5653996467590332
+      Pitch: 0.859796404838562
       Target Frame: <Fixed Frame>
       Value: Orbit (rviz)
-      Yaw: 0.8053956627845764
+      Yaw: 6.088585376739502
     Saved: ~
 Window Geometry:
   Displays:
