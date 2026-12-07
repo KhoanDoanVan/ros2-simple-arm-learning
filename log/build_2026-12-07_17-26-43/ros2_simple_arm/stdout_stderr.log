@@ -1,0 +1,27 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/__pycache__/spawn_robot.launch.cpython-312.pyc
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/__pycache__/world.launch.cpython-312.pyc
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/check_urdf.launch.py
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/spawn_robot.launch.py
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/world.launch.py
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/worlds/empty.sdf
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/rviz/urdf.rviz
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/urdf/materials.xacro
+-- Symlinking: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/urdf/simon_arm.gazebo
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/urdf/simon_arm.xacro
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ament_index/resource_index/package_run_dependencies/ros2_simple_arm
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ament_index/resource_index/parent_prefix_path/ros2_simple_arm
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/environment/path.sh
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/environment/path.dsv
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/local_setup.bash
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/local_setup.sh
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/local_setup.zsh
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/local_setup.dsv
+-- Symlinking: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/package.dsv
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ament_index/resource_index/packages/ros2_simple_arm
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/cmake/ros2_simple_armConfig.cmake
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/cmake/ros2_simple_armConfig-version.cmake
+-- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/package.xml

@@ -2,4 +2,6 @@
 **/Thumbs.db
 
 
-/.vscode
+.vscode/
+
+*__pycache__
