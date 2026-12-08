@@ -1,6 +1,6 @@
 # ROS 2 Simple Arm Learning
 
-![ROS 2 Simple Arm in Gazebo and RViz](<assets/Screenshot from 2026-12-07 18-10-08.png>)
+![ROS 2 Simple Arm in Gazebo and RViz](<assets/Screenshot from 2026-12-08 12-38-53.png>)
 
 A beginner-friendly ROS 2 project for building and simulating a simple robotic arm from scratch with URDF/Xacro, Gazebo Sim, and RViz.
 
