@@ -32,4 +32,37 @@
     </plugin>
   </gazebo>
 
+  <!--
+  <gazebo>
+    <plugin
+        filename="gz-sim-detachable-joint-system"
+        name="gz::sim::systems::DetachableJoint"
+    >
+        <parent_link>left_finger</parent_link>
+
+        <child_model>green_cylinder</child_model>
+        <child_link>link</child_link>
+
+        <detach_topic>/green/detach</detach_topic>
+        <attach_topic>/green/attach</attach_topic>
+        <output_topic>/green/state</output_topic>
+    </plugin>
+  </gazebo>
+    -->
+
+    <!-- attach this gazebo config into left_finger -->
+    <gazebo reference="left_finger">
+
+        <!-- sensor will observe the collision geometry of the left finger -->
+        <sensor name="sensor_contact" type="contact">
+            <contact>
+                <collision>left_finger_collision</collision>
+                <topic>/contact_left_finger</topic>
+            </contact>
+
+            <always_on>1</always_on>
+            <update_rate>100</update_rate>
+        </sensor>
+    </gazebo>
+
 </robot>
