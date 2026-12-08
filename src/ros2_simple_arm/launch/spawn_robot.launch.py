@@ -192,7 +192,7 @@ def generate_launch_description():
     )
 
 
-    # Gazebo Bridge Node
+    # Gazebo Bridge Node to bridge /cmd_vel and /odom
     gz_bridge_node = Node(
         package='ros_gz_bridge',
         executable='parameter_bridge',
@@ -216,6 +216,22 @@ def generate_launch_description():
         package='joint_state_publisher_gui',
         executable='joint_state_publisher_gui',
         name='joint_state_publisher_gui'
+    )
+
+
+    joint_state_broadcaster_spawner = Node(
+        package='controller_manager',
+        executable='spawner',
+        name='joint_state_broadcaster_spawner',
+        output='screen',
+        arguments=[
+            'joint_state_broadcaster'
+        ],
+        parameters=[
+            {
+                'use_sim_time': LaunchConfiguration('use_sim_time')
+            }
+        ]
     )
 
     # Arm Controller spawner
@@ -255,6 +271,7 @@ def generate_launch_description():
     launch_description.add_action(spawn_urdf_node)
 
     launch_description.add_action(gz_bridge_node)
+    launch_description.add_action(joint_state_broadcaster_spawner)
     launch_description.add_action(arm_controller_spawner)
 
     launch_description.add_action(rviz_node)
