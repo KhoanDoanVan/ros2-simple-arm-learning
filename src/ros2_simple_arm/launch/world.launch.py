@@ -33,7 +33,9 @@ def generate_launch_description():
                     'worlds',
                     LaunchConfiguration('world')
                 ]),
-                TextSubstitution(text=' -r -v 1')
+                TextSubstitution(
+                    text=' -r -v 1 --render-engine ogre'
+                )
             ],
             'on_exit_shutdown': 'true'
         }.items()

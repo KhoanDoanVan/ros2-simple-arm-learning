@@ -93,6 +93,12 @@ def generate_launch_description():
         'gz_bridge.yaml'
     )
 
+    robot_controllers = PathJoinSubstitution([
+        pkg_ros2_simple_arm,
+        'config',
+        'controller_position.yaml'
+    ])
+
     # World Launch
     world_launch = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
@@ -212,6 +218,24 @@ def generate_launch_description():
         name='joint_state_publisher_gui'
     )
 
+    # Arm Controller spawner
+    arm_controller_spawner = Node(
+        package='controller_manager',
+        executable='spawner',
+        name='arm_controller_spawner',
+        output='screen',
+        arguments=[
+            'arm_controller',
+            '--param-file',
+            robot_controllers
+        ],
+        parameters=[
+            {
+                'use_sim_time': LaunchConfiguration('use_sim_time')
+            }
+        ]
+    )
+
 
     launch_description = LaunchDescription()
 
@@ -231,6 +255,7 @@ def generate_launch_description():
     launch_description.add_action(spawn_urdf_node)
 
     launch_description.add_action(gz_bridge_node)
+    launch_description.add_action(arm_controller_spawner)
 
     launch_description.add_action(rviz_node)
 

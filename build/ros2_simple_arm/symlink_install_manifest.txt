@@ -1,3 +1,4 @@
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/config/controller_position.yaml
 /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/config/gz_bridge.yaml
 /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/__pycache__/spawn_robot.launch.cpython-312.pyc
 /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/__pycache__/world.launch.cpython-312.pyc
@@ -5,6 +6,7 @@
 /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/spawn_robot.launch.py
 /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/world.launch.py
 /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/worlds/empty.sdf
+/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/worlds/world.sdf
 /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/rviz/urdf.rviz
 /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/urdf/materials.xacro
 /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/urdf/simon_arm.gazebo

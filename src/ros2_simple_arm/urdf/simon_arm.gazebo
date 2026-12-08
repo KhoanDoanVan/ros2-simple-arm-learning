@@ -4,7 +4,8 @@
   <gazebo>
     <plugin
       filename="gz-sim-joint-state-publisher-system"
-      name="gz::sim::systems::JointStatePublisher">
+      name="gz::sim::systems::JointStatePublisher"
+    >
 
       <topic>joint_states</topic>
 
@@ -16,4 +17,19 @@
       <joint_name>right_finger_joint</joint_name>
     </plugin>
   </gazebo>
+
+
+  <!-- STEP 9 - ROS2 Control plugin -->
+  <gazebo>
+    <!-- this plugin will read the <ros2_control> blocks in URDF -->
+    <plugin
+        filename="gz_ros2_control-system"
+        name="gz_ros2_control::GazeboSimROS2ControlPlugin"
+    >
+        <parameters>
+            $(find ros2_simple_arm)/config/controller_position.yaml
+        </parameters>
+    </plugin>
+  </gazebo>
+
 </robot>

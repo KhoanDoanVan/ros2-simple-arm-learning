@@ -1,0 +1,32 @@
+[0.008s] Invoking command in '/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm -- -j4 -l4
+[0.033s] Invoked command in '/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm -- -j4 -l4
+[0.038s] Invoking command in '/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm
+[0.042s] -- Install configuration: ""
+[0.043s] -- Execute custom install script
+[0.043s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/config/gz_bridge.yaml
+[0.043s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/__pycache__/spawn_robot.launch.cpython-312.pyc
+[0.043s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/__pycache__/world.launch.cpython-312.pyc
+[0.043s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/check_urdf.launch.py
+[0.044s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/spawn_robot.launch.py
+[0.044s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/launch/world.launch.py
+[0.044s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/worlds/empty.sdf
+[0.044s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/rviz/urdf.rviz
+[0.044s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/urdf/materials.xacro
+[0.044s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/urdf/simon_arm.gazebo
+[0.044s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/urdf/simon_arm.xacro
+[0.044s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ament_index/resource_index/package_run_dependencies/ros2_simple_arm
+[0.044s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ament_index/resource_index/parent_prefix_path/ros2_simple_arm
+[0.045s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/environment/ament_prefix_path.sh
+[0.045s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/environment/ament_prefix_path.dsv
+[0.045s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/environment/path.sh
+[0.045s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/environment/path.dsv
+[0.045s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/local_setup.bash
+[0.045s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/local_setup.sh
+[0.045s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/local_setup.zsh
+[0.045s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/local_setup.dsv
+[0.045s] -- Symlinking: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/package.dsv
+[0.049s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ament_index/resource_index/packages/ros2_simple_arm
+[0.050s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/cmake/ros2_simple_armConfig.cmake
+[0.050s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/cmake/ros2_simple_armConfig-version.cmake
+[0.050s] -- Up-to-date symlink: /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/install/ros2_simple_arm/share/ros2_simple_arm/package.xml
+[0.051s] Invoked command in '/home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/simonisdev/Documents/ROS2/ros2-simple-arm-learning/build/ros2_simple_arm
