@@ -210,6 +210,58 @@ def generate_launch_description():
         ]
     )
 
+    # Node to bridge camera topics
+    gz_image_bridge_node = Node(
+        package='ros_gz_image',
+        executable='image_bridge',
+        arguments=[
+            '/gripper_camera/image',
+            '/table_camera/image',
+        ],
+        output='screen',
+        parameters=[
+            {
+                'use_sim_time': LaunchConfiguration('use_sim_time'),
+                'gripper_camera.image.compressed.jpeg_quality': 75,
+                'table_camera.image.compressed.jpeg_quality': 75,
+            },
+        ],
+    )
+
+    # Relay node to republish camera_info to image/camera_info
+    relay_gripper_camera_info_node = Node(
+        package='topic_tools',
+        executable='relay',
+        name='relay_camera_info',
+        output='screen',
+        arguments=[
+            'gripper_camera/camera_info',
+            'gripper_camera/image/camera_info'
+        ],
+        parameters=[
+            {
+                'use_sim_time': LaunchConfiguration('use_sim_time')
+            }
+        ]
+    )
+
+    # Relay node to republish camera_info to image/camera_info
+    relay_table_camera_info_node = Node(
+        package='topic_tools',
+        executable='relay',
+        name='relay_table_camera_info',
+        output='screen',
+        arguments=[
+            'table_camera/camera_info',
+            'table_camera/image/camera_info',
+        ],
+        parameters=[
+            {
+                'use_sim_time': LaunchConfiguration('use_sim_time'),
+            },
+        ],
+    )
+
 
     # Slider for controlling joint
     joint_state_publisher_gui_node = Node(
@@ -271,6 +323,12 @@ def generate_launch_description():
     launch_description.add_action(spawn_urdf_node)
 
     launch_description.add_action(gz_bridge_node)
+
+    launch_description.add_action(gz_image_bridge_node)
+    launch_description.add_action(relay_gripper_camera_info_node)
+    launch_description.add_action(relay_table_camera_info_node)
+
+
     launch_description.add_action(joint_state_broadcaster_spawner)
     launch_description.add_action(arm_controller_spawner)
 
