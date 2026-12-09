@@ -379,13 +379,17 @@
               <size>1.5 0.80000000000000004 0.029999999999999999</size>
             </box>
           </geometry>
-          <material>
-            <diffuse>1 1 1 1</diffuse>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
-            </script>
+        <material>
+            <ambient>0.6 0.4 0.2 1</ambient>
+            <diffuse>0.6 0.4 0.2 1</diffuse>
 
+            <pbr>
+              <metal>
+                <albedo_map>model://Table/Table_Diffuse.jpg</albedo_map>
+                <metalness>0</metalness>
+                <roughness>0.8</roughness>
+              </metal>
+            </pbr>
           </material>
         </visual>
         <collision name='front_left_leg'>
@@ -562,12 +566,17 @@
               <size>1.5 0.80000000000000004 0.029999999999999999</size>
             </box>
           </geometry>
-          <material>
-            <diffuse>1 1 1 1</diffuse>
-            <script>
-              <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
-            </script>
+        <material>
+            <ambient>0.6 0.4 0.2 1</ambient>
+            <diffuse>0.6 0.4 0.2 1</diffuse>
+
+            <pbr>
+              <metal>
+                <albedo_map>model://Table/Table_Diffuse.jpg</albedo_map>
+                <metalness>0</metalness>
+                <roughness>0.8</roughness>
+              </metal>
+            </pbr>
           </material>
         </visual>
         <collision name='front_left_leg'>
