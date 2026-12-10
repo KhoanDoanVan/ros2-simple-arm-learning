@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'send_joint_angles = ros2_simple_arm_py.send_joint_angles:main',
         ],
     },
 )
